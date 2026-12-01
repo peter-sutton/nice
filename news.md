@@ -11,14 +11,12 @@
 
 # 11.2026
 
-<h3> My reply and review article <a href="https://www.degruyterbrill.com/document/doi/10.1515/tl-2026-3019/html">  Polysemy, copredication and the limits of property versatility</a>  has been published in Theoretical Linguistics. This article is a reply to Liebesman and Magidor's <a href="https://www.degruyterbrill.com/document/doi/10.1515/tl-2026-2002/html"> What copredication can(not) teach us</a>.  
-</h3>
+<h3> My reply and review article <a href="https://www.degruyterbrill.com/document/doi/10.1515/tl-2026-3019/html">  Polysemy, copredication and the limits of property versatility</a>  has been published in Theoretical Linguistics. This article is a reply to Liebesman and Magidor's <a href="https://www.degruyterbrill.com/document/doi/10.1515/tl-2026-2002/html"> What copredication can(not) teach us</a>.</h3>
 
 
 # 10.2026
 
-<h3> I gave a talk on <a href="https://peter-sutton.github.io/bielefeld_handout.pdf">Missive nouns, polysemy and coercion</a> at a workshop in Bielefeld on: Flexible meaning adjustments in context: underspecification vs. reinterpretation. 
-
+<h3> I gave a talk on <a href="https://peter-sutton.github.io/bielefeld_handout.pdf">Missive nouns, polysemy and coercion</a> at a workshop in Bielefeld on: Flexible meaning adjustments in context: underspecification vs. reinterpretation. </h3>
 
 
 
@@ -41,6 +39,7 @@
 <a href="https://sites.google.com/view/pac2026"> PAC website </a>
 
 <a href="https://drive.google.com/drive/folders/1Q4U_6S_vDR1JpbZKHuRrTroyDGmYvesp?usp=drive_link"> Slides and posters for PAC</a>
+
 
 # 07.2026
 
