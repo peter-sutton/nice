@@ -9,6 +9,25 @@
     </tbody>
 </table>
 
+# 11.2026
+
+<h3> My reply and review article <a href="https://www.degruyterbrill.com/document/doi/10.1515/tl-2026-3019/html">  Polysemy, copredication and the limits of property versatility</a>  has been published in Theoretical Linguistics. This article is a reply to Liebesman and Magidor's <a href="https://www.degruyterbrill.com/document/doi/10.1515/tl-2026-2002/html"> What copredication can(not) teach us</a>.  
+</h3>
+
+
+# 10.2026
+
+<h3> I gave a talk on <a href="https://peter-sutton.github.io/bielefeld_handout.pdf">Missive nouns, polysemy and coercion</a> at a workshop in Bielefeld on: Flexible meaning adjustments in context: underspecification vs. reinterpretation. 
+
+
+
+
+# 09.2026
+
+<h3> I gave a talk at Sinn und Bedeutung 31 in Nantes: P. R Sutton & R. Cooper - Nominal that-complementisers: eventualities, situations and polysemy.
+</h3>
+
+
 
 # 08.2026
 
